@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SK Mobile – Preorder your devices with us</title>
+<title>SK Mobile – Black Friday Deals</title>
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap');
@@ -579,6 +579,112 @@ footer strong { color: rgba(255,255,255,0.8); }
 @media (prefers-reduced-motion: reduce) {
   .loader-ring, .loader-logo-stack .logo-phone, .loader-logo-stack .logo-arc-outer, .loader-logo-stack .logo-arc-inner { animation: none !important; }
 }
+
+/* ===================== BLACK FRIDAY THEME ===================== */
+:root {
+  --navy: #0a0a0b; --blue: #e11d2e; --blue-light: #ff4757;
+  --gray-50: #0e0e10; --gray-100: #1a1a1d; --gray-200: #2c2c31;
+  --gray-400: #8e8e97; --gray-600: #b9b9c1; --gray-800: #e8e8ea; --gray-900: #f6f6f7;
+  --bf-red: #e11d2e; --bf-red-hot: #ff4757; --bf-gold: #ffc83d; --bf-panel: #151517;
+}
+body {
+  background-color: #0e0e10;
+  background-image: radial-gradient(ellipse at 50% -10%, #2c0a0f 0%, #0e0e10 48%);
+  background-attachment: fixed;
+  color: var(--gray-900);
+}
+.pw-mark { filter: brightness(0) invert(1); opacity: 0.035; }
+
+/* nav */
+nav { background: #000; border-bottom: 2px solid var(--bf-red); box-shadow: 0 2px 24px rgba(225,29,46,0.3); }
+.logo-stack:hover { filter: drop-shadow(0 4px 16px rgba(255,71,87,0.55)) brightness(0) invert(1); }
+.cart-btn:hover { background: #c4121f; }
+.swaptop-btn { background: var(--bf-gold); color: #111; }
+.swaptop-btn svg { color: #111; }
+.swaptop-btn:hover { background: #f5b800; }
+
+/* hero */
+.hero { background: linear-gradient(135deg, #000 0%, #1a0509 55%, #3d0a11 100%); }
+.hero::before { background: radial-gradient(circle, rgba(225,29,46,0.28) 0%, transparent 65%); }
+.hero::after { background: radial-gradient(circle, rgba(255,200,61,0.16) 0%, transparent 65%); }
+.hero-eyebrow { background: rgba(255,200,61,0.12); border-color: rgba(255,200,61,0.45); color: var(--bf-gold); }
+.hero h1 em { color: var(--bf-gold); }
+.hero-badge svg { color: var(--bf-gold); }
+
+/* tabs + search */
+.tabs-wrap { background: #0a0a0b; border-bottom: 2px solid var(--gray-200); }
+.tab:hover { color: var(--bf-gold); }
+.tab.active { color: #fff; border-bottom-color: var(--bf-gold); }
+.search-box:focus-within { background: var(--gray-100); border-color: var(--bf-gold); }
+.search-clear:hover { background: rgba(225,29,46,0.18); }
+
+/* sections */
+.section-title { color: #fff; }
+.section-title span { color: var(--bf-red-hot); }
+.search-empty p span { color: var(--bf-gold); }
+.coming-soon-wrap h2 { color: #fff; }
+
+/* product cards */
+.product-card { position: relative; background: var(--bf-panel); }
+.product-card:hover { border-color: var(--bf-red-hot); box-shadow: 0 8px 32px rgba(225,29,46,0.28); }
+.product-card.flagship { border-color: var(--gold); background: linear-gradient(180deg, #2a2008 0%, var(--bf-panel) 60%); }
+.product-card.flagship:hover { box-shadow: 0 8px 32px rgba(217,119,6,0.3); }
+.product-card::after {
+  content: 'Black Friday'; position: absolute; top: 10px; right: 10px; z-index: 2; pointer-events: none;
+  background: var(--bf-red); color: #fff; font-size: 10px; font-weight: 800; letter-spacing: 1.2px;
+  text-transform: uppercase; padding: 4px 10px; border-radius: 100px; box-shadow: 0 2px 10px rgba(0,0,0,0.35);
+}
+.card-image { background: radial-gradient(circle at 50% 40%, #ffffff 0%, #e2e2e7 100%); }
+.card-header { background: #000; border-bottom: 2px solid var(--bf-red); }
+.product-card.flagship .card-header { border-bottom-color: var(--gold); }
+.card-price { color: var(--bf-gold); }
+.was-price {
+  font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; font-size: 14px; font-weight: 500;
+  color: var(--gray-400); text-decoration: line-through; text-decoration-color: var(--bf-red-hot);
+  text-decoration-thickness: 2px; margin-bottom: 6px;
+}
+.card-dp { background: rgba(225,29,46,0.1); border-color: rgba(225,29,46,0.35); }
+.dp-label { color: var(--bf-red-hot); }
+.dp-val { color: #ff8a94; }
+.product-card.flagship .card-dp { background: rgba(217,119,6,0.12); border-color: rgba(217,119,6,0.4); }
+.product-card.flagship .dp-label, .product-card.flagship .dp-val { color: #fbbf24; }
+.add-btn { background: linear-gradient(135deg, #e11d2e, #a8101c); }
+.add-btn:hover { background: linear-gradient(135deg, #ff3b4a, #c4121f); }
+.add-btn.added, .add-btn.added:hover { background: var(--green); }
+.storage-btn { background: var(--gray-100); color: var(--gray-600); border-color: var(--gray-200); }
+.storage-btn:hover { border-color: var(--bf-red-hot); color: #fff; }
+.storage-btn.selected { background: var(--bf-red); border-color: var(--bf-red); color: #fff; }
+
+/* cart */
+.cart-panel { background: #121214; box-shadow: -8px 0 40px rgba(0,0,0,0.6); }
+.cart-panel-header { background: #000; border-bottom: 2px solid var(--bf-red); }
+.cart-item-icon { background: linear-gradient(135deg, #e11d2e, #a8101c); }
+.cart-item-price { color: var(--bf-gold); }
+.cart-was { display: block; font-size: 12px; font-weight: 500; color: var(--gray-400); text-decoration: line-through; text-decoration-color: var(--bf-red-hot); }
+.cart-item-remove:hover { background: rgba(225,29,46,0.18); }
+.checkout-form h3 { color: var(--bf-gold); }
+.form-row input, .form-row textarea { background: var(--gray-100); color: #fff; }
+.form-row input:focus, .form-row textarea:focus { border-color: var(--bf-red-hot); }
+.cart-total { background: #000; border: 1px solid var(--gray-200); }
+.cart-total-val { color: var(--bf-gold); }
+.submit-btn { background: linear-gradient(135deg, #e11d2e, #a8101c); }
+.terms-box { background: var(--gray-100); }
+.terms-box strong, .terms-check strong { color: #fff; }
+.toast { background: #222226; border: 1px solid #38383e; }
+.toast.success { background: var(--green); border-color: transparent; }
+.toast.error { background: var(--red); border-color: transparent; }
+
+/* floating contact */
+.fab-btn { background: var(--bf-red); box-shadow: 0 8px 24px rgba(225,29,46,0.4); }
+.fab-btn:hover { background: #ff3b4a; }
+.fab-option { background: var(--gray-100); color: #fff; }
+.fab-option:hover { border-color: var(--bf-red-hot); }
+.fab-option.fab-call svg { color: var(--bf-gold); }
+
+/* footer + loader */
+footer { background: #000; border-top: 2px solid var(--bf-red); }
+.section-loader { background: radial-gradient(circle at 50% 42%, rgba(70,8,16,0.95) 0%, rgba(0,0,0,0.98) 70%); }
+.loader-ring { border-color: rgba(255,71,87,0.18); border-top-color: var(--bf-red-hot); border-right-color: var(--bf-gold); }
 </style>
 </head>
 <body>
@@ -623,6 +729,7 @@ footer strong { color: rgba(255,255,255,0.8); }
 </nav>
 
 <div class="hero">
+  <div class="hero-eyebrow">Black Friday Sale</div>
   
   
 
@@ -789,11 +896,11 @@ footer strong { color: rgba(255,255,255,0.8); }
     <div class="cart-total">
       <div>
         <div class="cart-total-label">Total Price</div>
-        <div class="cart-total-val" id="totalPrice">ZMK 0.00</div>
+        <div class="cart-total-val" id="totalPrice">ZMW 0.00</div>
       </div>
       <div style="text-align:right">
         <div class="cart-total-label">Deposit Due</div>
-        <div class="cart-total-val" id="totalDp">ZMK 0.00</div>
+        <div class="cart-total-val" id="totalDp">ZMW 0.00</div>
       </div>
     </div>
     <button class="submit-btn" onclick="submitOrder()" id="submitBtn" disabled>
@@ -1002,7 +1109,7 @@ const products = {
     { id:'i11pm-256', model:'iPhone 11 Pro Max', storage:'256 GB', price:7290.00,  flagship:false, img:img.i11pm },
     { id:'i12p-128',  model:'iPhone 12 Pro',     storage:'128 GB', price:7660.00,  flagship:false, img:img.i12p },
     { id:'i12p-256',  model:'iPhone 12 Pro',     storage:'256 GB', price:8130.00,  flagship:false, img:img.i12p },
-    { id:'i12pm-126', model:'iPhone 12 Pro Max', storage:'126 GB', price:8360.00,  flagship:false, img:img.i12pm },
+    { id:'i12pm-128', model:'iPhone 12 Pro Max', storage:'128 GB', price:8360.00,  flagship:false, img:img.i12pm },
     { id:'i12pm-256', model:'iPhone 12 Pro Max', storage:'256 GB', price:9290.00,  flagship:false, img:img.i12pm },
     { id:'i13p-128',  model:'iPhone 13 Pro',     storage:'128 GB', price:10450.00, flagship:false, img:img.i13p },
     { id:'i13p-256',  model:'iPhone 13 Pro',     storage:'256 GB', price:11140.00, flagship:false, img:img.i13p },
@@ -1024,8 +1131,12 @@ const products = {
 };
 
 let cart = [];
-const fmt = n => 'ZMK ' + n.toLocaleString('en-US', { minimumFractionDigits:2, maximumFractionDigits:2 });
+const fmt = n => 'ZMW ' + n.toLocaleString('en-US', { minimumFractionDigits:2, maximumFractionDigits:2 });
 const dp  = n => n * 0.70;
+// Storefront price adjustment: keep the listed price as `was`, sell at `price`
+const PRICE_FACTOR = 0.9;
+const adjPrice = n => Math.round(n * PRICE_FACTOR * 100) / 100;
+Object.values(products).forEach(list => list.forEach(p => { p.was = p.price; p.price = adjPrice(p.price); }));
 
 function phoneIcon() {
   return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
@@ -1083,12 +1194,13 @@ function renderProducts() {
         <div class="card-body">
           ${g.variants.length > 1 ? `<div class="storage-selector">${btnHtml}</div>` : ''}
           <div class="card-price-row">
-            <div class="card-price-label">Selling Price</div>
-            <div class="card-price" id="prodprice-${cat}-${g.model.replace(/\s+/g,'-')}"><span class="cur">ZMK </span>${p.price.toLocaleString('en-US',{minimumFractionDigits:2})}</div>
+            <div class="card-price-label">Black Friday Price</div>
+            <div class="was-price" id="prodwas-${cat}-${g.model.replace(/\s+/g,'-')}">${fmt(p.was)}</div>
+          <div class="card-price" id="prodprice-${cat}-${g.model.replace(/\s+/g,'-')}"><span class="cur">ZMW </span>${p.price.toLocaleString('en-US',{minimumFractionDigits:2})}</div>
           </div>
           <div class="card-dp">
             <span class="dp-label">Deposit</span>
-            <span class="dp-val" id="proddp-${cat}-${g.model.replace(/\s+/g,'-')}">ZMK ${dp(p.price).toLocaleString('en-US',{minimumFractionDigits:2})}</span>
+            <span class="dp-val" id="proddp-${cat}-${g.model.replace(/\s+/g,'-')}">ZMW ${dp(p.price).toLocaleString('en-US',{minimumFractionDigits:2})}</span>
           </div>
           <button class="add-btn" id="prodbtn-${cat}-${g.model.replace(/\s+/g,'-')}" onclick="addToCart('${p.id}','${cat}','${g.model.replace(/'/g,"\\'")}')">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
@@ -1121,9 +1233,11 @@ function selectProdStorage(cat, model, idx) {
   const orderBtn  = document.getElementById('prodbtn-' + cat + '-' + slug);
   const card      = document.getElementById('prodcard-' + cat + '-' + slug);
 
-  if (priceEl)   priceEl.innerHTML = '<span class="cur">ZMK </span>' + v.price.toLocaleString('en-US',{minimumFractionDigits:2});
-  if (dpEl)      dpEl.textContent  = 'ZMK ' + dp(v.price).toLocaleString('en-US',{minimumFractionDigits:2});
+  if (priceEl)   priceEl.innerHTML = '<span class="cur">ZMW </span>' + v.price.toLocaleString('en-US',{minimumFractionDigits:2});
+  if (dpEl)      dpEl.textContent  = 'ZMW ' + dp(v.price).toLocaleString('en-US',{minimumFractionDigits:2});
   if (storageEl) storageEl.textContent = v.storage;
+  const wasEl = document.getElementById('prodwas-' + cat + '-' + slug);
+  if (wasEl) wasEl.textContent = fmt(v.was);
 
   // Update storage btn active state
   if (card) card.querySelectorAll('.storage-btn').forEach((btn, i) => btn.classList.toggle('selected', i === idx));
@@ -1195,7 +1309,7 @@ function renderCartItems() {
       <div class="cart-item-info">
         <div class="cart-item-name">${item.model}</div>
         <div class="cart-item-storage">${item.storage}</div>
-        <div class="cart-item-price">ZMK ${item.price.toLocaleString('en-US',{minimumFractionDigits:2})}</div>
+        <div class="cart-item-price">${item.was ? '<span class="cart-was">' + fmt(item.was) + '</span>' : ''}ZMW ${item.price.toLocaleString('en-US',{minimumFractionDigits:2})}</div>
       </div>
       <button class="cart-item-remove" onclick="removeFromCart('${item.id}')">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
@@ -1239,7 +1353,7 @@ async function submitOrder() {
   // so raw <tr>/<td> tags would show up as visible text in the customer's inbox).
   const itemsList = cart.map(i => {
     const itemDp = dp(i.price);
-    return `${i.model} (${i.storage})  —  ZMK ${i.price.toLocaleString('en-US',{minimumFractionDigits:2})}  (Deposit: ZMK ${itemDp.toLocaleString('en-US',{minimumFractionDigits:2})})`;
+    return `${i.model} (${i.storage})  —  ZMW ${i.price.toLocaleString('en-US',{minimumFractionDigits:2})}  (was ${fmt(i.was)})  (Deposit: ZMW ${itemDp.toLocaleString('en-US',{minimumFractionDigits:2})})`;
   }).join('\n');
   const orderRef = 'SKM-' + Date.now().toString().slice(-6);
   const btn = document.getElementById('submitBtn');
@@ -1439,6 +1553,7 @@ const preownedPhones = [
 ];
 
 // Track selected storage per phone
+preownedPhones.forEach(p => p.options.forEach(o => { o.was = o.price; o.price = adjPrice(o.price); }));
 const poSelected = {};
 preownedPhones.forEach(p => { poSelected[p.id] = 0; });
 
@@ -1461,12 +1576,13 @@ function renderPreowned() {
       <div class="card-body">
         <div class="storage-selector">${btnHtml}</div>
         <div class="card-price-row">
-          <div class="card-price-label">Selling Price</div>
-          <div class="card-price" id="po-price-${p.id}"><span class="cur">ZMK </span>${opt.price.toLocaleString('en-US',{minimumFractionDigits:2})}</div>
+          <div class="card-price-label">Black Friday Price</div>
+          <div class="was-price" id="po-was-${p.id}">${fmt(opt.was)}</div>
+          <div class="card-price" id="po-price-${p.id}"><span class="cur">ZMW </span>${opt.price.toLocaleString('en-US',{minimumFractionDigits:2})}</div>
         </div>
         <div class="card-dp">
           <span class="dp-label">Deposit</span>
-          <span class="dp-val" id="po-dp-${p.id}">ZMK ${deposit.toLocaleString('en-US',{minimumFractionDigits:2})}</span>
+          <span class="dp-val" id="po-dp-${p.id}">ZMW ${deposit.toLocaleString('en-US',{minimumFractionDigits:2})}</span>
         </div>
         <button class="add-btn" id="pobtn-${p.id}" onclick="addPreownedToCart('${p.id}')">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
@@ -1485,8 +1601,9 @@ function selectStorage(id, idx) {
   const p = preownedPhones.find(x => x.id === id);
   const opt = p.options[idx];
   // Update price display
-  document.getElementById('po-price-'+id).innerHTML = '<span class="cur">ZMK </span>' + opt.price.toLocaleString('en-US',{minimumFractionDigits:2});
-  document.getElementById('po-dp-'+id).textContent = 'ZMK ' + dp(opt.price).toLocaleString('en-US',{minimumFractionDigits:2});
+  document.getElementById('po-price-'+id).innerHTML = '<span class="cur">ZMW </span>' + opt.price.toLocaleString('en-US',{minimumFractionDigits:2});
+  document.getElementById('po-dp-'+id).textContent = 'ZMW ' + dp(opt.price).toLocaleString('en-US',{minimumFractionDigits:2});
+  document.getElementById('po-was-'+id).textContent = fmt(opt.was);
   // Update card header storage label
   document.querySelector('#pocard-'+id+' .card-storage').textContent = opt.storage;
   // Update button states
@@ -1507,7 +1624,7 @@ function addPreownedToCart(id) {
   const opt = p.options[idx];
   const cartId = id + '-' + idx;
   if (cart.find(i => i.id === cartId)) { showToast('Already in cart!', 'info'); return; }
-  cart.push({ id: cartId, model: p.model + ' (Pre-Owned)', storage: opt.storage, price: opt.price });
+  cart.push({ id: cartId, model: p.model + ' (Pre-Owned)', storage: opt.storage, price: opt.price, was: opt.was });
   updateCartUI();
   const btn = document.getElementById('pobtn-'+id);
   btn.classList.add('added');
@@ -1536,7 +1653,7 @@ function renderSwap() {
       <h3>${p.model}</h3>
       <p>Trade in your device toward a new phone or case at SK Mobile.</p>
       <div class="swap-price-label">Estimated Credit</div>
-      <div class="swap-price">ZMK ${p.value.toLocaleString('en-US')}</div>
+      <div class="swap-price">ZMW ${p.value.toLocaleString('en-US')}</div>
       <button class="swap-btn" onclick="window.open('https://wa.me/260771156710?text=' + encodeURIComponent('Hi! I want to swap my ${p.model} (${p.condition}) for credit.'), '_blank')">Get My Trade-In Value</button>
     </div>`
   ).join('');
@@ -1570,7 +1687,7 @@ function renderTop() {
         <h3>${p.model}</h3>
         <p>${p.storage} · Customer favorite this month</p>
         <div class="top-card-footer">
-          <div class="top-price">ZMK ${p.price.toLocaleString('en-US')}</div>
+          <div class="top-price">ZMW ${p.price.toLocaleString('en-US')}</div>
           <button class="top-action-btn" onclick="showSection('${cat}', document.querySelector('[onclick*=\\'${cat}\\']'))">View</button>
         </div>
       </div>
